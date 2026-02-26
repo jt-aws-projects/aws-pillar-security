@@ -1,0 +1,6 @@
+aws_region            = "us-east-1"
+project               = "security"
+environment           = "security"
+security_account_id   = "your-security-account-id"
+management_account_id = "your-management-account-id"
+alert_email           = "you@yourdomain.com"
